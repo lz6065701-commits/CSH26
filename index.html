@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Pinball - 3D 弹球游戏</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="ui-overlay">
+            <div id="top-bar">
+                <div id="score-display">
+                    <span class="label">SCORE</span>
+                    <span id="score-value">0</span>
+                </div>
+                <div id="combo-display" class="hidden">
+                    <span id="combo-value">x2</span>
+                </div>
+                <div id="lives-display">
+                    <span class="label">BALLS</span>
+                    <span id="lives-value"></span>
+                </div>
+            </div>
+            <div id="launch-bar" class="hidden">
+                <div id="launch-power"></div>
+            </div>
+            <div id="message-overlay" class="hidden">
+                <div id="message-box">
+                    <h1 id="message-title"></h1>
+                    <p id="message-text"></p>
+                    <p id="message-hint"></p>
+                </div>
+            </div>
+            <div id="start-screen">
+                <h1>3D PINBALL</h1>
+                <div class="subtitle">3D 弹球游戏</div>
+                <div class="controls-info">
+                    <p><kbd>A</kbd> / <kbd>←</kbd> 左挡板</p>
+                    <p><kbd>D</kbd> / <kbd>→</kbd> 右挡板</p>
+                    <p><kbd>Space</kbd> 发射弹球</p>
+                </div>
+                <button id="start-btn">开始游戏</button>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
